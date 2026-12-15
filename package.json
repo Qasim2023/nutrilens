@@ -28,7 +28,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "pdfjs-dist": "^6.3.289"
   },
   "devDependencies": {
